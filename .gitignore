@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+# Runtime CRM records contain customer contact information; keep them local.
+/data/*.json
+# Exported reports include real customer details; share directly, not via Git.
+/CRM_ассенизатор_учет.xlsx
+/CRM_учет_сейчас.pdf
